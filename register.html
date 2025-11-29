@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register as Donor</title>
+
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff9999, #ff4d4d);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .form-container {
+            background: white;
+            padding: 35px;
+            width: 90%;
+            max-width: 450px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+            animation: fadeUp 0.7s ease-in-out;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: #cc0000;
+        }
+
+        label {
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border-radius: 10px;
+            border: 1px solid #aaa;
+            outline: none;
+            transition: 0.3s ease;
+        }
+
+        input:focus, select:focus {
+            border-color: #ff3333;
+            box-shadow: 0 0 8px rgba(255, 102, 102, 0.6);
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: #ff3333;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s ease;
+            box-shadow: 0 0 10px rgba(255, 102, 102, 0.7);
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.9), 0 0 40px red;
+        }
+    </style>
+</head>
+<script>
+    function sendName(event) {
+        event.preventDefault(); // Stops the form from refreshing page
+
+        let username = document.querySelector("input[placeholder='Enter your name']").value;
+
+        window.location.href = "certificate.html?name=" + encodeURIComponent(username);
+    }
+</script>
+
+
+<body>
+
+    <div class="form-container">
+        <h2>Donor Registration</h2>
+
+        <!-- ⭐ Updated with action="certificate.html" -->
+        <form action="certificate.html">
+            <form onsubmit="sendName(event)">
+
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age" required />
+
+            <label for="blood">Blood Group</label>
+            <select id="blood" name="blood" required>
+                <option value="">Select</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+            </select>
+
+            <label for="phone">Mobile Number</label>
+            <input type="tel" id="phone" name="phone" required />
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</body>
+</html>

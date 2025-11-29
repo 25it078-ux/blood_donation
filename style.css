@@ -1,0 +1,99 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ff5252, #d50000);
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+/* HEADER + CONTENT BOXES */
+header, .info, .form-section {
+    background: white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+header {
+    text-align: center;
+    background: #c70039;
+    color: white;
+}
+
+h2 {
+    color: #c70039;
+    text-align: center;
+}
+
+/* REGISTER PAGE FORM WRAPPER */
+.form-container {
+    max-width: 420px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.25);
+    animation: fadeUp 0.6s;
+}
+
+/* Fade Animation */
+@keyframes fadeUp {
+    0% { transform: translateY(20px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+/* INPUTS */
+.input-box input,
+.input-box select,
+textarea,
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #d50000;
+    box-shadow: 0 0 10px rgba(213, 0, 0, 0.6);
+    outline: none;
+}
+
+/* SUBMIT BUTTON (GLowing & Works as Link or Button) */
+.submit-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 14px;
+    background: #d50000;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 4px 12px rgba(213,0,0,0.4);
+}
+
+.submit-btn:hover {
+    background: #ff1744;
+    transform: scale(1.04);
+    box-shadow: 0 0 18px rgba(255, 23, 68, 0.9),
+                0 0 30px rgba(255, 82, 82, 0.6);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    color: white;
+    font-size: 18px;
+}

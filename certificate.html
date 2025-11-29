@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate of Appreciation</title>
+
+    <style>
+
+        body {
+            font-family: "Poppins", sans-serif;
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle at top, #ffb3b3, #ff4d4d);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            animation: fadeIn 1.2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(1.05); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .certificate-box {
+            background: white;
+            width: 90%;
+            max-width: 600px;
+            padding: 40px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 0 25px rgba(255, 0, 0, 0.5);
+            animation: popUp 1s ease;
+        }
+
+        @keyframes popUp {
+            0% { transform: scale(0.5); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .medal {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 20px;
+            background: gold;
+            border-radius: 50%;
+            box-shadow: 0 0 20px gold, 0 0 40px gold;
+            animation: spin 4s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg);}
+            100% { transform: rotate(360deg);}
+        }
+
+        h1 {
+            margin: 10px 0;
+            color: #cc0000;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        p {
+            font-size: 1.1rem;
+        }
+
+        .donor-name {
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: #990000;
+        }
+
+        .btn {
+            margin-top: 25px;
+            padding: 12px 25px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 30px;
+            background: #ff3333;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 0 10px #ff9999;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px white, 0 0 40px red;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="certificate-box">
+        <div class="medal"></div>
+
+        <h1>🎉 Certificate of Appreciation 🎉</h1>
+        <p>Thank you for registering as a donor.</p>
+
+        <p class="donor-name">You are a true lifesaver! ❤️</p>
+
+        <p>Your willingness to donate blood shows your compassion and courage.  
+        Together, we save lives!</p>
+
+        <button class="btn" onclick="window.location.href='index.html'">Back to Home</button>
+    </div>
+
+</body>
+</html>
